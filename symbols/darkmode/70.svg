@@ -1,0 +1,27 @@
+<svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g filter="url(#filter0_f_2413_23313)">
+<use xlink:href="#stroke0_2413_23313" fill="#F2F7FA"/>
+<mask id="stroke1_2413_23313" fill="white">
+<use xlink:href="#stroke0_2413_23313"/>
+</mask>
+<path d="M14.5 7C12.1707 7 10.2557 8.76985 10.0244 11.0381C9.85339 11.0124 9.67818 11 9.5 11C7.567 11 6 12.567 6 14.5C6 16.4134 7.53545 17.9667 9.44141 17.998V18H19.6719V17.9951C22.0775 17.9047 24 15.9277 24 13.5C24 11.0147 21.9853 9 19.5 9C19.0988 9 18.71 9.05287 18.3398 9.15137C17.5487 7.86074 16.1247 7 14.5 7Z" stroke-width="2" stroke="#729AAA" stroke-opacity="0.4" mask="url(#stroke1_2413_23313)"/>
+</g>
+<rect x="2.00024" y="13" width="24" height="8" fill="url(#paint0_linear_2413_23313)" fill-opacity="0.8"/>
+<path d="M4.00024 21H15.0002" stroke-linecap="round" stroke="#729AAA" stroke-opacity="0.4"/>
+<path d="M18.0002 21H22.0002" stroke-linecap="round" stroke="#729AAA" stroke-opacity="0.4"/>
+<path d="M13.0002 18.5L21.0002 18.5" stroke-linecap="round" stroke="#729AAA" stroke-opacity="0.4"/>
+<path d="M5.00024 18.5H10.0002" stroke-linecap="round" stroke="#729AAA" stroke-opacity="0.4"/>
+<path d="M6.00024 16L15.0002 16" stroke-linecap="round" stroke="#729AAA" stroke-opacity="0.4"/>
+<defs>
+<filter id="filter0_f_2413_23313" x="0" y="0" width="28" height="28" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1" result="effect1_foregroundBlur_2413_23313"/>
+</filter>
+<linearGradient id="paint0_linear_2413_23313" x1="14.0002" y1="13" x2="14.0002" y2="15.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<path id="stroke0_2413_23313" d="M14.5 7C12.1707 7 10.2557 8.76985 10.0244 11.0381C9.85339 11.0124 9.67818 11 9.5 11C7.567 11 6 12.567 6 14.5C6 16.4134 7.53545 17.9667 9.44141 17.998V18H19.6719V17.9951C22.0775 17.9047 24 15.9277 24 13.5C24 11.0147 21.9853 9 19.5 9C19.0988 9 18.71 9.05287 18.3398 9.15137C17.5487 7.86074 16.1247 7 14.5 7Z"/>
+</defs>
+</svg>
