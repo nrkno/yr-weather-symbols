@@ -1,27 +1,20 @@
-<svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g filter="url(#filter0_f_2413_12770)">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <use xlink:href="#stroke0_2413_12770" fill="#F2F7FA"/>
 <mask id="stroke1_2413_12770" fill="white">
 <use xlink:href="#stroke0_2413_12770"/>
 </mask>
-<path d="M14.5 7C12.1707 7 10.2557 8.76985 10.0244 11.0381C9.85339 11.0124 9.67818 11 9.5 11C7.567 11 6 12.567 6 14.5C6 16.4134 7.53545 17.9667 9.44141 17.998V18H19.6719V17.9951C22.0775 17.9047 24 15.9277 24 13.5C24 11.0147 21.9853 9 19.5 9C19.0988 9 18.71 9.05287 18.3398 9.15137C17.5487 7.86074 16.1247 7 14.5 7Z" stroke-width="2" stroke="#729AAA" mask="url(#stroke1_2413_12770)"/>
-</g>
-<rect x="2.00024" y="13" width="24" height="8" fill="url(#paint0_linear_2413_12770)" fill-opacity="0.8"/>
-<path d="M4.00024 21H15.0002" stroke-linecap="round" stroke="#729AAA"/>
-<path d="M18.0002 21H22.0002" stroke-linecap="round" stroke="#729AAA"/>
-<path d="M13.0002 18.5L21.0002 18.5" stroke-linecap="round" stroke="#729AAA"/>
-<path d="M5.00024 18.5H10.0002" stroke-linecap="round" stroke="#729AAA"/>
-<path d="M6.00024 16L15.0002 16" stroke-linecap="round" stroke="#729AAA"/>
+<path d="M12.5 5C10.1707 5 8.25574 6.76985 8.02441 9.03809C7.85339 9.0124 7.67818 9 7.5 9C5.567 9 4 10.567 4 12.5C4 14.4134 5.53545 15.9667 7.44141 15.998V16H17.6719V15.9951C20.0775 15.9047 22 13.9277 22 11.5C22 9.01472 19.9853 7 17.5 7C17.0988 7 16.71 7.05287 16.3398 7.15137C15.5487 5.86074 14.1247 5 12.5 5Z" stroke-width="2" stroke="#729AAA" mask="url(#stroke1_2413_12770)"/>
+<rect x="0.000244141" y="10" width="24" height="9" fill="url(#paint0_linear_2413_12770)"/>
+<path d="M2.00024 19H13.0002" stroke-linecap="round" stroke="#729AAA"/>
+<path d="M16.0002 19H20.0002" stroke-linecap="round" stroke="#729AAA"/>
+<path d="M11.0002 16.5L19.0002 16.5" stroke-linecap="round" stroke="#729AAA"/>
+<path d="M3.00024 16.5H8.00024" stroke-linecap="round" stroke="#729AAA"/>
+<path d="M4.00024 14L13.0002 14" stroke-linecap="round" stroke="#729AAA"/>
 <defs>
-<filter id="filter0_f_2413_12770" x="0" y="0" width="28" height="28" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
-<feGaussianBlur stdDeviation="1" result="effect1_foregroundBlur_2413_12770"/>
-</filter>
-<linearGradient id="paint0_linear_2413_12770" x1="14.0002" y1="13" x2="14.0002" y2="15.5" gradientUnits="userSpaceOnUse">
+<linearGradient id="paint0_linear_2413_12770" x1="12.0002" y1="10" x2="12.0002" y2="15.625" gradientUnits="userSpaceOnUse">
 <stop stop-color="white" stop-opacity="0"/>
-<stop offset="1" stop-color="white"/>
+<stop offset="0.516743" stop-color="white"/>
 </linearGradient>
-<path id="stroke0_2413_12770" d="M14.5 7C12.1707 7 10.2557 8.76985 10.0244 11.0381C9.85339 11.0124 9.67818 11 9.5 11C7.567 11 6 12.567 6 14.5C6 16.4134 7.53545 17.9667 9.44141 17.998V18H19.6719V17.9951C22.0775 17.9047 24 15.9277 24 13.5C24 11.0147 21.9853 9 19.5 9C19.0988 9 18.71 9.05287 18.3398 9.15137C17.5487 7.86074 16.1247 7 14.5 7Z"/>
+<path id="stroke0_2413_12770" d="M12.5 5C10.1707 5 8.25574 6.76985 8.02441 9.03809C7.85339 9.0124 7.67818 9 7.5 9C5.567 9 4 10.567 4 12.5C4 14.4134 5.53545 15.9667 7.44141 15.998V16H17.6719V15.9951C20.0775 15.9047 22 13.9277 22 11.5C22 9.01472 19.9853 7 17.5 7C17.0988 7 16.71 7.05287 16.3398 7.15137C15.5487 5.86074 14.1247 5 12.5 5Z"/>
 </defs>
 </svg>

@@ -14,7 +14,7 @@
 <path d="M3.25098 21.2991L4.75098 18.701" stroke-linecap="round" stroke="#C7E0F2"/>
 <path d="M2.50098 20.0001L5.50098 20.0001" stroke-linecap="round" stroke="#C7E0F2"/>
 <path d="M3.25098 18.7011L4.75098 21.2991" stroke-linecap="round" stroke="#C7E0F2"/>
-<use xlink:href="#stroke1_2413_23312" fill="#FF921D"/>
+<use xlink:href="#stroke1_2413_23312" fill="#FF921D" fill-opacity="0.4"/>
 <mask id="stroke2_2413_23312" maskUnits="userSpaceOnUse" x="9" y="10" width="7" height="12" fill="black">
 <rect fill="white" x="9" y="10" width="7" height="12"/>
 <use xlink:href="#stroke1_2413_23312"/>
