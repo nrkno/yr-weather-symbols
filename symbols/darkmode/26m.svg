@@ -20,7 +20,7 @@
 <g clip-path="url(#clip2_2413_23252)">
 <path d="M16.5446 20.0235L15.4554 21.9764" stroke-width="1.5" stroke-linecap="round" stroke="#01A1BE"/>
 </g>
-<use xlink:href="#stroke3_2413_23252" fill="#FF921D" fill-opacity="0.4"/>
+<use xlink:href="#stroke3_2413_23252" fill="#FECA36"/>
 <mask id="stroke4_2413_23252" maskUnits="userSpaceOnUse" x="9" y="10" width="7" height="12" fill="black">
 <rect fill="white" x="9" y="10" width="7" height="12"/>
 <use xlink:href="#stroke3_2413_23252"/>

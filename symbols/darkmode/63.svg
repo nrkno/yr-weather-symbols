@@ -8,7 +8,7 @@
 <g clip-path="url(#clip1_2413_23302)">
 <path d="M8.54458 19.0235L7.45542 20.9764" stroke-width="1.5" stroke-linecap="round" stroke="#01A1BE"/>
 </g>
-<use xlink:href="#stroke1_2413_23302" fill="#FF921D" fill-opacity="0.4"/>
+<use xlink:href="#stroke1_2413_23302" fill="#FECA36"/>
 <mask id="stroke2_2413_23302" maskUnits="userSpaceOnUse" x="9" y="10" width="7" height="12" fill="black">
 <rect fill="white" x="9" y="10" width="7" height="12"/>
 <use xlink:href="#stroke1_2413_23302"/>
